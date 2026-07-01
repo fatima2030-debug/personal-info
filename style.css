@@ -1,0 +1,12 @@
+.tech-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    border: 1px solid var(--border-stroke);
+}
+.html-dot { background-color: #e34c26; }
+.css-dot { background-color: #264de4; }
+.js-dot { background-color: #f0db4f; }
+.react-dot { background-color: #61dbfb; }
+.csharp-dot { background-color: #171515; }
