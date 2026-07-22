@@ -3,174 +3,720 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lawal Fatimoh | Full-Stack Developer & Web Designer</title>
-    <!-- Google Fonts for Typography -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Links directly to your style.css file -->
+    <title>Lawal Fatima | Full Stack Developer</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
+
 <body>
 
-    <!-- Navigation Header -->
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="#" class="brand">LF.DEV</a>
-            <!-- Simplified text-based button to ensure absolute click stability on all phones -->
-            <button class="menu-btn" id="menu-toggle" aria-label="Toggle Navigation">MENU</button>
-            <nav class="nav-links" id="nav-links">
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#projects">Work</a>
-                <a href="#experience">Experience</a>
-            </nav>
-        </div>
-    </header>
+<!-- ================= NAVBAR ================= -->
 
-    <!-- Main Content Container -->
-    <main class="wrapper">
+<header>
 
-        <!-- Hero Card Section -->
-        <section class="hero-card">
-            <span class="location-badge">📍 Lagos, Nigeria</span>
-            <h1 class="hero-name">Lawal Fatimoh</h1>
-            <p class="hero-tagline">Full Stack Developer & Web Designer</p>
-            <p class="hero-bio">Building high-performance web applications with robust backend foundations and pixel-perfect user interfaces.</p>
-            
-            <div class="hero-actions">
-                <a href="mailto:lawalfatimoh@email.com" class="btn-block btn-primary">Hire Me ➔</a>
-                <div class="social-cluster">
-                    </a>
-                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-                </div>
-            </div>
-        </section>
+<nav class="navbar">
 
-        <!-- About & Stack Section -->
-        <section id="about" class="grid-layout">
-            <div class="section-header">
-                <h2>01 / Profile</h2>
-            </div>
-            <div class="section-content">
-                <p class="profile-text">I bridge the gap between elegant frontend user interaction and solid backend application logic. From prototyping interfaces to managing databases, I engineer web structures engineered for speed and clarity.</p>
-                
-                <h3 class="sub-label">Core Tech Stack</h3>
-                <div class="tech-grid">
-                    <div class="tech-tag"><span class="tech-dot html-dot"></span> HTML5</div>
-                    <div class="tech-tag"><span class="tech-dot css-dot"></span> CSS3</div>
-                    <div class="tech-tag"><span class="tech-dot js-dot"></span> JavaScript</div>
-                    <div class="tech-tag"><span class="tech-dot react-dot"></span> React</div>
-                    <div class="tech-tag"><span class="tech-dot csharp-dot"></span> C# (.NET)</div>
-                </div>
-            </div>
-        </section>
+<div class="logo">
+<h2>Lawal Fatima</h2>
+</div>
 
-        <!-- Services Section -->
-        <section id="services" class="grid-layout">
-            <div class="section-header">
-                <h2>02 / Services</h2>
-            </div>
-            <div class="section-content card-stack">
-                <div class="service-box">
-                    <div class="service-meta">
-                        <h3>💻 Web Development</h3>
-                    </div>
-                    <p>Writing highly responsive web systems, logical API endpoints, and clean, modular application source code.</p>
-                </div>
+<ul class="nav-links">
 
-                <div class="service-box">
-                    <div class="service-meta">
-                        <h3>🎨 Web Design</h3>
-                    </div>
-                    <p>Designing modern layout patterns, typography hierarchies, and interactive user experiences tailored to your audience.</p>
-                </div>
-            </div>
-        </section>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
 
-        <!-- Projects Section -->
-        <section id="projects" class="grid-layout">
-            <div class="section-header">
-                <h2>03 / Selected Work</h2>
-            </div>
-            <div class="section-content card-stack">
-                
-                <article class="project-box">
-                    <div class="project-body">
-                        <span class="project-category">Full-Stack Application</span>
-                        <h3>Enterprise Management Engine</h3>
-                        <p>A secure portal processing enterprise datasets using a dynamic C# backend architecture paired with a React dashboard interface.</p>
-                        <div class="project-tags">
-                            <span>C#</span><span>React</span><span>SQL</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-action" aria-label="View Project Source">VIEW ➔</a>
-                </article>
+</ul>
 
-                <article class="project-box">
-                    <div class="project-body">
-                        <span class="project-category">Web Design & Dev</span>
-                        <h3>E-Commerce Dynamic Platform</h3>
-                        <p>A completely responsive frontend application layer featuring optimized layout rendering speeds and fluid product catalogs.</p>
-                        <div class="project-tags">
-                            <span>JavaScript</span><span>HTML/CSS</span><span>Web Design</span>
-                        </div>
-                    </div>
-                    <a href="#" class="project-action" aria-label="View Live Project">VIEW ➔</a>
-                </article>
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
 
-            </div>
-        </section>
+</nav>
 
-        <!-- Experience & Education Section -->
-        <section id="experience" class="grid-layout">
-            <div class="section-header">
-                <h2>04 / Timeline</h2>
-            </div>
-            <div class="section-content timeline-stack">
-                
-                <div class="timeline-row">
-                    <span class="timeline-time">2024 — Present</span>
-                    <div class="timeline-detail">
-                        <h4>Full-Stack Web Developer</h4>
-                        <p class="institution">Tech Solutions Agency | Lagos, Nigeria</p>
-                        <p class="timeline-desc">Architecting robust web systems, managing database relations, and styling intuitive design modules.</p>
-                    </div>
-                </div>
+</header>
 
-                <div class="timeline-row">
-                    <span class="timeline-time">2021 — 2024</span>
-                    <div class="timeline-detail">
-                        <h4>Frontend Developer & Web Designer</h4>
-                        <p class="institution">Creative Digital Studio</p>
-                        <p class="timeline-desc">Crafting responsive custom client UI themes and programming modular JavaScript interactive interfaces.</p>
-                    </div>
-                </div>
+<!-- ================= HERO ================= -->
 
-                <div class="timeline-row">
-                    <span class="timeline-time">Honours</span>
-                    <div class="timeline-detail">
-                        <h4>Key Professional Achievements</h4>
-                        <ul class="achieve-list">
-                            <li>✅ Designed and deployed 15+ scalable web products.</li>
-                            <li>✅ Optimized a web app query module, cutting loading speeds by 30%.</li>
-                        </ul>
-                    </div>
-                </div>
+<section id="home" class="hero">
 
-            </div>
-        </section>
+<div class="hero-content">
 
-    </main>
+<h3>Hello, I'm</h3>
 
-    <!-- Footer -->
-    <footer class="footer-bar">
-        <div class="footer-container">
-            <p>&copy; 2026 Lawal Fatimoh. Engineered with passion in Lagos.</p>
-        </div>
-    </footer>
+<h1>Lawal Fatima</h1>
 
-    <!-- Links directly to your script.js file -->
-    <script src="script.js"></script>
+<h2>Full Stack Developer & Web Designer</h2>
+
+<p>
+I build responsive, fast and modern websites and web
+applications that help businesses grow online.
+My passion is turning ideas into powerful digital solutions.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn">
+View Projects
+</a>
+
+<a href="#contact" class="btn btn2">
+Hire Me
+</a>
+
+</div>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+<a href="mailto:Fatimaadewumi877@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="lawal.jpg.jpeg" alt="Lawal Fatima">
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<h3>Who Am I?</h3>
+
+<p>
+
+I'm <strong>Lawal Fatima</strong>, a passionate
+Full Stack Developer and Web Designer with experience
+building responsive websites and modern web applications.
+
+I specialize in creating attractive user interfaces,
+interactive websites, business websites, portfolio
+websites, e-commerce platforms and custom web solutions.
+
+My goal is to deliver high-quality, user-friendly
+and scalable applications that solve real-world problems.
+
+</p>
+
+<a href="#" class="btn">
+Download CV
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">
+<i class="fab fa-html5"></i>
+<h3>HTML5</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-css3-alt"></i>
+<h3>CSS3</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-react"></i>
+<h3>React</h3>
+</div>
+
+<div class="skill-card">
+<i class="fas fa-database"></i>
+<h3>MySQL</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-node"></i>
+<h3>Node.js</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-github"></i>
+<h3>GitHub</h3>
+</div>
+
+<div class="skill-card">
+<i class="fas fa-code"></i>
+<h3>C# / ASP.NET</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="services">
+
+<h2 class="title">Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+<i class="fas fa-laptop-code"></i>
+<h3>Web Development</h3>
+<p>Responsive and modern websites.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-palette"></i>
+<h3>Web Design</h3>
+<p>Creative and professional UI/UX designs.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-shopping-cart"></i>
+<h3>E-Commerce</h3>
+<p>Online stores with payment integration.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-mobile-alt"></i>
+<h3>Responsive Design</h3>
+<p>Mobile-friendly websites for every device.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-tools"></i>
+<h3>Website Maintenance</h3>
+<p>Keeping your website secure and updated.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-server"></i>
+<h3>Backend Development</h3>
+<p>Powerful server-side applications and APIs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+
+<h3>L A Gadgets Global Enerprises </h3>
+
+<p>
+A full-stack web application for managing Premium Gadgets Plug.
+</p>
+
+<a href="#">https://fatima2030-debug.github.io/Gadgets</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>NaijaDelights| Premium Nigerian Restaurant</h3>
+
+<p>
+NaijaDelights Restaurant- order delicious Nigerian meals online with delivery.
+</p>
+
+<a href="#">https://fatima2030-debug.github.io/niger-food</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Social Medial dashbord</h3>
+
+<p>
+A complete social medial dashbord, handle the posts.
+</p>
+
+<a href="#">http://127.0.0.1:5504/INDEX.html</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact-container">
+
+<form>
+
+<input type="text"
+placeholder="Your Name"
+required>
+
+<input type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+placeholder="Your Message"
+required></textarea>
+
+<button class="btn">
+Send Message
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<h3>Let's Work Together</h3>
+
+<p>
+<i class="fas fa-envelope"></i>
+
+Fatimaadewumi877@gmail.com
+
+</p>
+
+<p>
+<i class="www.linkedin.com/in/lawal-fatimoh-b3b5503b4"></i>
+
+LinkedIn
+
+</p>
+
+<p>
+<i class="https://github.com/dashboard"></i>
+
+GitHub
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 Lawal Fatima.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawal Fatima | Full Stack Developer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<h2>Lawal Fatima</h2>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Lawal Fatima</h1>
+
+<h2>Full Stack Developer & Web Designer</h2>
+
+<p>
+I build responsive, fast and modern websites and web
+applications that help businesses grow online.
+My passion is turning ideas into powerful digital solutions.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn">
+View Projects
+</a>
+
+<a href="#contact" class="btn btn2">
+Hire Me
+</a>
+
+</div>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+
+<a href="mailto:Fatimaadewumi877@gmail.com">
+<i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/profile.png" alt="Lawal Fatima">
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<h3>Who Am I?</h3>
+
+<p>
+
+I'm <strong>Lawal Fatima</strong>, a passionate
+Full Stack Developer and Web Designer with experience
+building responsive websites and modern web applications.
+
+I specialize in creating attractive user interfaces,
+interactive websites, business websites, portfolio
+websites, e-commerce platforms and custom web solutions.
+
+My goal is to deliver high-quality, user-friendly
+and scalable applications that solve real-world problems.
+
+</p>
+
+<a href="#" class="btn">
+Download CV
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="skills">
+
+<h2 class="title">My Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-card">
+<i class="fab fa-html5"></i>
+<h3>HTML5</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-css3-alt"></i>
+<h3>CSS3</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-js"></i>
+<h3>JavaScript</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-react"></i>
+<h3>React</h3>
+</div>
+
+<div class="skill-card">
+<i class="fas fa-database"></i>
+<h3>MySQL</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-node"></i>
+<h3>Node.js</h3>
+</div>
+
+<div class="skill-card">
+<i class="fab fa-github"></i>
+<h3>GitHub</h3>
+</div>
+
+<div class="skill-card">
+<i class="fas fa-code"></i>
+<h3>C# / ASP.NET</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="services">
+
+<h2 class="title">Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+<i class="fas fa-laptop-code"></i>
+<h3>Web Development</h3>
+<p>Responsive and modern websites.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-palette"></i>
+<h3>Web Design</h3>
+<p>Creative and professional UI/UX designs.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-shopping-cart"></i>
+<h3>E-Commerce</h3>
+<p>Online stores with payment integration.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-mobile-alt"></i>
+<h3>Responsive Design</h3>
+<p>Mobile-friendly websites for every device.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-tools"></i>
+<h3>Website Maintenance</h3>
+<p>Keeping your website secure and updated.</p>
+</div>
+
+<div class="service-card">
+<i class="fas fa-server"></i>
+<h3>Backend Development</h3>
+<p>Powerful server-side applications and APIs.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="project-container">
+
+<div class="project-card">
+
+<h3>Student Management System</h3>
+
+<p>
+A full-stack web application for managing students,
+courses and results.
+</p>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Hotel Management System</h3>
+
+<p>
+Hotel booking and room management system.
+</p>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+<div class="project-card">
+
+<h3>Job Portal</h3>
+
+<p>
+A complete recruitment platform for employers and job seekers.
+</p>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact-container">
+
+<form>
+
+<input type="text"
+placeholder="Your Name"
+required>
+
+<input type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+placeholder="Your Message"
+required></textarea>
+
+<button class="btn">
+Send Message
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<h3>Let's Work Together</h3>
+
+<p>
+<i class="fas fa-envelope"></i>
+
+Fatimaadewumi877@gmail.com
+
+</p>
+
+<p>
+<i class="fab fa-linkedin"></i>
+
+LinkedIn
+
+</p>
+
+<p>
+<i class="fab fa-github"></i>
+
+GitHub
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 Lawal Fatima.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="out.js"></script>
+
 </body>
 </html>
